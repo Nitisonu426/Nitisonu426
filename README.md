@@ -2,24 +2,38 @@
 
 🚀 ECE Engineer | Embedded Systems & IoT Enthusiast | Programmer | Educator
 
-Turning ideas into intelligent solutions through Electronics, Programming & Innovation.
+Building innovative solutions through Electronics, Programming and Technology.
 
 I'm a Final-Year B.Tech student in Electronics and Communication Engineering (ECE) at Government Engineering College, Vaishali.
 
-I'm passionate about Embedded Systems, Internet of Things (IoT), and technology-driven problem-solving. I enjoy exploring new technologies, building practical projects, and sharing knowledge through teaching Mathematics and Physics.
+I am passionate about Embedded Systems, Internet of Things (IoT), Electronics and real-world engineering applications. I enjoy building practical projects, exploring emerging technologies and sharing knowledge through teaching.
+
+---
+
+🎓 Education
+
+- Degree: Bachelor of Technology (B.Tech)
+- Branch: Electronics and Communication Engineering (ECE)
+- College: Government Engineering College, Vaishali
+- Academic Status: Final Year
+- CGPA: 7.29
 
 ---
 
 🛠️ Technical Skills
 
-Programming & Hardware
+Programming Languages
 
 "C" (https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 "C++" (https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-"Verilog" (https://img.shields.io/badge/Verilog-8A2BE2?style=for-the-badge)
+"Python" (https://img.shields.io/badge/Python-Basic-3776AB?style=for-the-badge&logo=python&logoColor=white)
+"Verilog" (https://img.shields.io/badge/Verilog-Basic-8A2BE2?style=for-the-badge)
+
+Hardware & Technologies
+
 "Arduino" (https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 "Raspberry Pi" (https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+"IoT" (https://img.shields.io/badge/Internet_of_Things-IoT-blue?style=for-the-badge)
 
 Core Areas
 
@@ -27,49 +41,83 @@ Core Areas
 - Internet of Things (IoT)
 - Electronics & Communication
 - Sensor Interfacing
-- Basic Digital Design
+- Digital Electronics
+- Railway Signalling & Communication Systems
+- Electrical Power Distribution Systems
 
-Professional Skills
+---
 
-- Mathematics & Physics Teaching
-- Problem Solving
-- Concept Explanation
-- Communication & Teamwork
+🏢 Internship & Industrial Training
 
-Languages
+1. East Central Railway
 
-- Hindi 🇮🇳
-- English 🌐
+Technical Training – Railway Signalling & Communication Systems
+
+Received practical exposure to important railway technologies:
+
+- Track Circuit
+- Axle Counter
+- Point Machine
+- MTRC System
+- Optical Fibre Cable (OFC) System
+- Quad Cable Communication System
+- Control Communication System
+- IP Exchange System
+
+Gained technical understanding of railway signalling and communication infrastructure.
+
+2. South Bihar Power Distribution Company Limited (SBPDCL)
+
+Internship Training | 26 October 2026 – 20 November 2026
+
+Successfully completed internship training at:
+
+- 33/11 KV Power Sub Station, Mauryalok, Patna
+- 33/11 KV Power Sub Station, Bander Bagicha, Patna
+- 33/11 KV Power Sub Station, Press Club, Patna
+
+Gained practical exposure to electrical power distribution systems and substation operations.
+
+Training Performance & Conduct: Very Good.
 
 ---
 
 💻 Featured Projects
 
-1. IoT-Based Health Monitoring System
+🏥 IoT-Based Health Monitoring System
 
-Tech Stack: Arduino | Raspberry Pi | Python | C++
+Technologies: Arduino | Raspberry Pi | Python | C++
 
 - Developed an IoT-based prototype for monitoring patient health parameters.
 - Used Arduino for sensor data collection.
 - Integrated Raspberry Pi for real-time monitoring.
-- Implemented automated data processing and remote monitoring.
-- Designed alert functionality for critical sensor readings.
+- Implemented automated data processing.
+- Designed remote monitoring and alert functionality for critical sensor readings.
 
-2. Embedded Systems Projects
+Objective: Exploring IoT-based solutions for real-time health monitoring.
 
-Tech Stack: Arduino | C | C++
+⚡ Embedded Systems & Electronics
 
 - Exploring microcontroller-based applications.
 - Practicing hardware interfacing and embedded programming.
-- Learning practical implementation of electronic systems.
+- Learning digital electronics and practical circuit applications.
 
-3. Digital Electronics & Verilog
-
-Tech Stack: Verilog | Digital Electronics
+🔌 Digital Electronics & Verilog
 
 - Exploring digital logic design.
 - Practicing basic Verilog programming.
-- Developing understanding of digital systems and hardware description languages.
+- Developing understanding of digital systems.
+
+---
+
+👨‍🏫 Teaching Experience
+
+Mathematics & Physics Educator | +2 Level
+
+- Experienced in teaching Mathematics and Physics.
+- Focused on concept clarity and logical understanding.
+- Passionate about simplifying complex concepts.
+- Believe in learning through understanding and practical examples.
 
 ---
 
@@ -83,35 +131,41 @@ Tech Stack: Verilog | Digital Electronics
 
 ---
 
-🎓 Education
+🌐 Languages
 
-Bachelor of Technology (B.Tech)
-Electronics and Communication Engineering (ECE)
-Government Engineering College, Vaishali
-Final Year Student
+- Hindi
+- English
 
 ---
 
-🤝 Let's Connect!
+🤝 Connect With Me
 
-I'm always interested in connecting with fellow developers, engineers, recruiters, and technology enthusiasts.
+I'm always interested in connecting with engineers, developers, recruiters and technology enthusiasts.
 
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)" (https://www.linkedin.com/in/nitish-kumar-2aa402425?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-""GitHub" (https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)" (https://github.com/Nitisonu426)
-""Email" (https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)" (mailto: nk7258066@gmail.com)
+Find Me On
+
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" (https://www.linkedin.com/in/nitish-kumar-2aa402425/)
+
+""GitHub" (https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/Nitisonu426)
+
+""Email" (https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:nk7258066@gmail.com)
+
+Email: nk7258066@gmail.com
+
+Contact: +91 7061131055
+
+Location: Vaishali, Bihar, India
 
 ---
 
 ⚡ Fun Fact
 
-I enjoy doing two things: Building technology and teaching concepts.
-
-I believe the best way to learn something is to understand it deeply and explain it simply.
+I enjoy both building technology and teaching concepts. I believe the best way to master something is to understand it deeply and explain it simply.
 
 💡 My Motto
 
-«"Great things are built when curiosity meets consistency."»
+«"Curiosity drives innovation, consistency builds expertise."»
 
 ---
 
-⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+⭐ Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me.
