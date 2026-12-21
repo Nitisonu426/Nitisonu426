@@ -75,11 +75,11 @@ Tech Stack: Verilog | Digital Electronics
 
 📊 GitHub Statistics
 
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=Nitisonu426&show_icons=true&theme=tokyonight&hide_border=true)
 
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=Nitisonu426&layout=compact&theme=tokyonight&hide_border=true)
 
-"GitHub Streak" (https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true)
+"GitHub Streak" (https://streak-stats.demolab.com?user=Nitisonu426&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -96,9 +96,9 @@ Final Year Student
 
 I'm always interested in connecting with fellow developers, engineers, recruiters, and technology enthusiasts.
 
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)" (YOUR_LINKEDIN_URL)
-""GitHub" (https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)" (https://github.com/YOUR_USERNAME)
-""Email" (https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)" (mailto:YOUR_EMAIL)
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)" (https://www.linkedin.com/in/nitish-kumar-2aa402425?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+""GitHub" (https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)" (https://github.com/Nitisonu426)
+""Email" (https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)" (mailto: nk7258066@gmail.com)
 
 ---
 
